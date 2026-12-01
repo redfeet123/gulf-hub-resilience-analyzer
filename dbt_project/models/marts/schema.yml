@@ -1,0 +1,62 @@
+version: 2
+
+models:
+  - name: dim_airports
+    description: "Airport dimension for all airports connected to the 11 Gulf hubs."
+    columns:
+      - name: iata
+        data_tests:
+          - unique
+          - not_null
+      - name: latitude
+        data_tests:
+          - not_null
+      - name: longitude
+        data_tests:
+          - not_null
+
+  - name: dim_hubs
+    description: "Gulf hub dimension with centrality and single-carrier fragility metrics."
+    columns:
+      - name: hub_iata
+        data_tests:
+          - unique
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ["DXB", "DWC", "AUH", "SHJ", "DOH", "JED", "RUH", "DMM", "MCT", "KWI", "BAH"]
+      - name: betweenness_centrality
+        data_tests:
+          - not_null
+
+  - name: fct_routes
+    description: "Undirected route corridor fact table between Gulf hubs and connected airports."
+    columns:
+      - name: source_iata
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_airports')
+                field: iata
+      - name: destination_iata
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_airports')
+                field: iata
+      - name: carrier_count
+        data_tests:
+          - not_null
+
+  - name: mart_carrier_exposure
+    description: "Carrier-level corridor counts and sole-carrier route exposure."
+    columns:
+      - name: airline_code
+        data_tests:
+          - unique
+          - not_null
+      - name: corridor_count
+        data_tests:
+          - not_null

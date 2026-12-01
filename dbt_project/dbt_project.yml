@@ -1,0 +1,20 @@
+name: "gulf_hub_resilience"
+version: "1.0.0"
+config-version: 2
+
+profile: "gulf_hub_resilience"
+
+model-paths: ["models"]
+test-paths: ["tests"]
+target-path: "target"
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+models:
+  gulf_hub_resilience:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table
+

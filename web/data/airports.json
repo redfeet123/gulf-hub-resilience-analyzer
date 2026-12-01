@@ -1,0 +1,2405 @@
+[
+    {
+        "iata": "YUL",
+        "name": "Montreal / Pierre Elliott Trudeau International Airport",
+        "city": "Montreal",
+        "country": "Canada",
+        "lat": 45.4706,
+        "lon": -73.7408,
+        "is_hub": false
+    },
+    {
+        "iata": "YYZ",
+        "name": "Lester B. Pearson International Airport",
+        "city": "Toronto",
+        "country": "Canada",
+        "lat": 43.6772,
+        "lon": -79.6306,
+        "is_hub": false
+    },
+    {
+        "iata": "ALG",
+        "name": "Houari Boumediene Airport",
+        "city": "Algier",
+        "country": "Algeria",
+        "lat": 36.691,
+        "lon": 3.21541,
+        "is_hub": false
+    },
+    {
+        "iata": "ORN",
+        "name": "Es Senia Airport",
+        "city": "Oran",
+        "country": "Algeria",
+        "lat": 35.6239,
+        "lon": -0.62118,
+        "is_hub": false
+    },
+    {
+        "iata": "ACC",
+        "name": "Kotoka International Airport",
+        "city": "Accra",
+        "country": "Ghana",
+        "lat": 5.60519,
+        "lon": -0.16679,
+        "is_hub": false
+    },
+    {
+        "iata": "KAN",
+        "name": "Mallam Aminu International Airport",
+        "city": "Kano",
+        "country": "Nigeria",
+        "lat": 12.0476,
+        "lon": 8.52462,
+        "is_hub": false
+    },
+    {
+        "iata": "LOS",
+        "name": "Murtala Muhammed International Airport",
+        "city": "Lagos",
+        "country": "Nigeria",
+        "lat": 6.57737,
+        "lon": 3.32116,
+        "is_hub": false
+    },
+    {
+        "iata": "TUN",
+        "name": "Tunis Carthage International Airport",
+        "city": "Tunis",
+        "country": "Tunisia",
+        "lat": 36.851,
+        "lon": 10.2272,
+        "is_hub": false
+    },
+    {
+        "iata": "BRU",
+        "name": "Brussels Airport",
+        "city": "Brussels",
+        "country": "Belgium",
+        "lat": 50.9014,
+        "lon": 4.48444,
+        "is_hub": false
+    },
+    {
+        "iata": "FRA",
+        "name": "Frankfurt am Main Airport",
+        "city": "Frankfurt",
+        "country": "Germany",
+        "lat": 50.03333,
+        "lon": 8.57056,
+        "is_hub": false
+    },
+    {
+        "iata": "HAM",
+        "name": "Hamburg Airport",
+        "city": "Hamburg",
+        "country": "Germany",
+        "lat": 53.6304,
+        "lon": 9.98823,
+        "is_hub": false
+    },
+    {
+        "iata": "DUS",
+        "name": "Düsseldorf Airport",
+        "city": "Duesseldorf",
+        "country": "Germany",
+        "lat": 51.2895,
+        "lon": 6.76678,
+        "is_hub": false
+    },
+    {
+        "iata": "MUC",
+        "name": "Munich Airport",
+        "city": "Munich",
+        "country": "Germany",
+        "lat": 48.3538,
+        "lon": 11.7861,
+        "is_hub": false
+    },
+    {
+        "iata": "TXL",
+        "name": "Berlin-Tegel Airport",
+        "city": "Berlin",
+        "country": "Germany",
+        "lat": 52.5597,
+        "lon": 13.2877,
+        "is_hub": false
+    },
+    {
+        "iata": "BHX",
+        "name": "Birmingham International Airport",
+        "city": "Birmingham",
+        "country": "United Kingdom",
+        "lat": 52.4539,
+        "lon": -1.74803,
+        "is_hub": false
+    },
+    {
+        "iata": "MAN",
+        "name": "Manchester Airport",
+        "city": "Manchester",
+        "country": "United Kingdom",
+        "lat": 53.3537,
+        "lon": -2.27495,
+        "is_hub": false
+    },
+    {
+        "iata": "LGW",
+        "name": "London Gatwick Airport",
+        "city": "London",
+        "country": "United Kingdom",
+        "lat": 51.1481,
+        "lon": -0.19028,
+        "is_hub": false
+    },
+    {
+        "iata": "LHR",
+        "name": "London Heathrow Airport",
+        "city": "London",
+        "country": "United Kingdom",
+        "lat": 51.4706,
+        "lon": -0.46194,
+        "is_hub": false
+    },
+    {
+        "iata": "NCL",
+        "name": "Newcastle Airport",
+        "city": "Newcastle",
+        "country": "United Kingdom",
+        "lat": 55.0375,
+        "lon": -1.69167,
+        "is_hub": false
+    },
+    {
+        "iata": "GLA",
+        "name": "Glasgow International Airport",
+        "city": "Glasgow",
+        "country": "United Kingdom",
+        "lat": 55.8719,
+        "lon": -4.43306,
+        "is_hub": false
+    },
+    {
+        "iata": "AMS",
+        "name": "Amsterdam Airport Schiphol",
+        "city": "Amsterdam",
+        "country": "Netherlands",
+        "lat": 52.3086,
+        "lon": 4.76389,
+        "is_hub": false
+    },
+    {
+        "iata": "DUB",
+        "name": "Dublin Airport",
+        "city": "Dublin",
+        "country": "Ireland",
+        "lat": 53.4213,
+        "lon": -6.27007,
+        "is_hub": false
+    },
+    {
+        "iata": "CPH",
+        "name": "Copenhagen Kastrup Airport",
+        "city": "Copenhagen",
+        "country": "Denmark",
+        "lat": 55.6179,
+        "lon": 12.656,
+        "is_hub": false
+    },
+    {
+        "iata": "OSL",
+        "name": "Oslo Lufthavn",
+        "city": "Oslo",
+        "country": "Norway",
+        "lat": 60.121,
+        "lon": 11.0502,
+        "is_hub": false
+    },
+    {
+        "iata": "WAW",
+        "name": "Warsaw Chopin Airport",
+        "city": "Warsaw",
+        "country": "Poland",
+        "lat": 52.1657,
+        "lon": 20.9671,
+        "is_hub": false
+    },
+    {
+        "iata": "ARN",
+        "name": "Stockholm-Arlanda Airport",
+        "city": "Stockholm",
+        "country": "Sweden",
+        "lat": 59.6519,
+        "lon": 17.9186,
+        "is_hub": false
+    },
+    {
+        "iata": "CPT",
+        "name": "Cape Town International Airport",
+        "city": "Cape Town",
+        "country": "South Africa",
+        "lat": -33.9648,
+        "lon": 18.6017,
+        "is_hub": false
+    },
+    {
+        "iata": "DUR",
+        "name": "King Shaka International Airport",
+        "city": "Durban",
+        "country": "South Africa",
+        "lat": -29.61444,
+        "lon": 31.11972,
+        "is_hub": false
+    },
+    {
+        "iata": "JNB",
+        "name": "OR Tambo International Airport",
+        "city": "Johannesburg",
+        "country": "South Africa",
+        "lat": -26.1392,
+        "lon": 28.246,
+        "is_hub": false
+    },
+    {
+        "iata": "MRU",
+        "name": "Sir Seewoosagur Ramgoolam International Airport",
+        "city": "Plaisance",
+        "country": "Mauritius",
+        "lat": -20.4302,
+        "lon": 57.6836,
+        "is_hub": false
+    },
+    {
+        "iata": "LUN",
+        "name": "Kenneth Kaunda International Airport Lusaka",
+        "city": "Lusaka",
+        "country": "Zambia",
+        "lat": -15.3308,
+        "lon": 28.4526,
+        "is_hub": false
+    },
+    {
+        "iata": "LAD",
+        "name": "Quatro de Fevereiro Airport",
+        "city": "Luanda",
+        "country": "Angola",
+        "lat": -8.85837,
+        "lon": 13.2312,
+        "is_hub": false
+    },
+    {
+        "iata": "SEZ",
+        "name": "Seychelles International Airport",
+        "city": "Mahe",
+        "country": "Seychelles",
+        "lat": -4.67434,
+        "lon": 55.5218,
+        "is_hub": false
+    },
+    {
+        "iata": "CMN",
+        "name": "Mohammed V International Airport",
+        "city": "Casablanca",
+        "country": "Morocco",
+        "lat": 33.3675,
+        "lon": -7.58997,
+        "is_hub": false
+    },
+    {
+        "iata": "DKR",
+        "name": "Léopold Sédar Senghor International Airport",
+        "city": "Dakar",
+        "country": "Senegal",
+        "lat": 14.7397,
+        "lon": -17.4902,
+        "is_hub": false
+    },
+    {
+        "iata": "ADD",
+        "name": "Addis Ababa Bole International Airport",
+        "city": "Addis Ababa",
+        "country": "Ethiopia",
+        "lat": 8.97789,
+        "lon": 38.7993,
+        "is_hub": false
+    },
+    {
+        "iata": "HGA",
+        "name": "Egal International Airport",
+        "city": "Hargeisa",
+        "country": "Somalia",
+        "lat": 9.51817,
+        "lon": 44.0888,
+        "is_hub": false
+    },
+    {
+        "iata": "BBO",
+        "name": "Berbera Airport",
+        "city": "Berbera",
+        "country": "Somalia",
+        "lat": 10.3892,
+        "lon": 44.9411,
+        "is_hub": false
+    },
+    {
+        "iata": "CAI",
+        "name": "Cairo International Airport",
+        "city": "Cairo",
+        "country": "Egypt",
+        "lat": 30.1219,
+        "lon": 31.4056,
+        "is_hub": false
+    },
+    {
+        "iata": "LXR",
+        "name": "Luxor International Airport",
+        "city": "Luxor",
+        "country": "Egypt",
+        "lat": 25.671,
+        "lon": 32.7066,
+        "is_hub": false
+    },
+    {
+        "iata": "ASW",
+        "name": "Aswan International Airport",
+        "city": "Aswan",
+        "country": "Egypt",
+        "lat": 23.9644,
+        "lon": 32.82,
+        "is_hub": false
+    },
+    {
+        "iata": "MBA",
+        "name": "Mombasa Moi International Airport",
+        "city": "Mombasa",
+        "country": "Kenya",
+        "lat": -4.03483,
+        "lon": 39.5942,
+        "is_hub": false
+    },
+    {
+        "iata": "BEN",
+        "name": "Benina International Airport",
+        "city": "Benghazi",
+        "country": "Libya",
+        "lat": 32.0968,
+        "lon": 20.2695,
+        "is_hub": false
+    },
+    {
+        "iata": "TIP",
+        "name": "Tripoli International Airport",
+        "city": "Tripoli",
+        "country": "Libya",
+        "lat": 32.6635,
+        "lon": 13.159,
+        "is_hub": false
+    },
+    {
+        "iata": "KGL",
+        "name": "Kigali International Airport",
+        "city": "Kigali",
+        "country": "Rwanda",
+        "lat": -1.96863,
+        "lon": 30.1395,
+        "is_hub": false
+    },
+    {
+        "iata": "JUB",
+        "name": "Juba International Airport",
+        "city": "Juba",
+        "country": "South Sudan",
+        "lat": 4.87201,
+        "lon": 31.6011,
+        "is_hub": false
+    },
+    {
+        "iata": "KRT",
+        "name": "Khartoum International Airport",
+        "city": "Khartoum",
+        "country": "Sudan",
+        "lat": 15.5895,
+        "lon": 32.5532,
+        "is_hub": false
+    },
+    {
+        "iata": "DAR",
+        "name": "Julius Nyerere International Airport",
+        "city": "Dar Es Salaam",
+        "country": "Tanzania",
+        "lat": -6.87811,
+        "lon": 39.2026,
+        "is_hub": false
+    },
+    {
+        "iata": "ZNZ",
+        "name": "Abeid Amani Karume International Airport",
+        "city": "Zanzibar",
+        "country": "Tanzania",
+        "lat": -6.22202,
+        "lon": 39.2249,
+        "is_hub": false
+    },
+    {
+        "iata": "EBB",
+        "name": "Entebbe International Airport",
+        "city": "Entebbe",
+        "country": "Uganda",
+        "lat": 0.04239,
+        "lon": 32.4435,
+        "is_hub": false
+    },
+    {
+        "iata": "SOF",
+        "name": "Sofia Airport",
+        "city": "Sofia",
+        "country": "Bulgaria",
+        "lat": 42.69669,
+        "lon": 23.41144,
+        "is_hub": false
+    },
+    {
+        "iata": "LCA",
+        "name": "Larnaca International Airport",
+        "city": "Larnaca",
+        "country": "Cyprus",
+        "lat": 34.8751,
+        "lon": 33.6249,
+        "is_hub": false
+    },
+    {
+        "iata": "BCN",
+        "name": "Barcelona International Airport",
+        "city": "Barcelona",
+        "country": "Spain",
+        "lat": 41.2971,
+        "lon": 2.07846,
+        "is_hub": false
+    },
+    {
+        "iata": "MAD",
+        "name": "Adolfo Suárez Madrid–Barajas Airport",
+        "city": "Madrid",
+        "country": "Spain",
+        "lat": 40.47193,
+        "lon": -3.56264,
+        "is_hub": false
+    },
+    {
+        "iata": "LYS",
+        "name": "Lyon Saint-Exupéry Airport",
+        "city": "Lyon",
+        "country": "France",
+        "lat": 45.72556,
+        "lon": 5.08111,
+        "is_hub": false
+    },
+    {
+        "iata": "NCE",
+        "name": "Nice-Côte d'Azur Airport",
+        "city": "Nice",
+        "country": "France",
+        "lat": 43.6584,
+        "lon": 7.21587,
+        "is_hub": false
+    },
+    {
+        "iata": "CDG",
+        "name": "Charles de Gaulle International Airport",
+        "city": "Paris",
+        "country": "France",
+        "lat": 49.0128,
+        "lon": 2.55,
+        "is_hub": false
+    },
+    {
+        "iata": "BUD",
+        "name": "Budapest Liszt Ferenc International Airport",
+        "city": "Budapest",
+        "country": "Hungary",
+        "lat": 47.42976,
+        "lon": 19.26109,
+        "is_hub": false
+    },
+    {
+        "iata": "MXP",
+        "name": "Malpensa International Airport",
+        "city": "Milano",
+        "country": "Italy",
+        "lat": 45.6306,
+        "lon": 8.72811,
+        "is_hub": false
+    },
+    {
+        "iata": "VCE",
+        "name": "Venice Marco Polo Airport",
+        "city": "Venice",
+        "country": "Italy",
+        "lat": 45.5053,
+        "lon": 12.3519,
+        "is_hub": false
+    },
+    {
+        "iata": "FCO",
+        "name": "Leonardo da Vinci–Fiumicino Airport",
+        "city": "Rome",
+        "country": "Italy",
+        "lat": 41.80028,
+        "lon": 12.23889,
+        "is_hub": false
+    },
+    {
+        "iata": "PRG",
+        "name": "Václav Havel Airport Prague",
+        "city": "Prague",
+        "country": "Czech Republic",
+        "lat": 50.1008,
+        "lon": 14.26,
+        "is_hub": false
+    },
+    {
+        "iata": "MLA",
+        "name": "Malta International Airport",
+        "city": "Malta",
+        "country": "Malta",
+        "lat": 35.8575,
+        "lon": 14.4775,
+        "is_hub": false
+    },
+    {
+        "iata": "VIE",
+        "name": "Vienna International Airport",
+        "city": "Vienna",
+        "country": "Austria",
+        "lat": 48.1103,
+        "lon": 16.5697,
+        "is_hub": false
+    },
+    {
+        "iata": "LIS",
+        "name": "Humberto Delgado Airport (Lisbon Portela Airport)",
+        "city": "Lisbon",
+        "country": "Portugal",
+        "lat": 38.7813,
+        "lon": -9.13592,
+        "is_hub": false
+    },
+    {
+        "iata": "OTP",
+        "name": "Henri Coandă International Airport",
+        "city": "Bucharest",
+        "country": "Romania",
+        "lat": 44.57111,
+        "lon": 26.085,
+        "is_hub": false
+    },
+    {
+        "iata": "GVA",
+        "name": "Geneva Cointrin International Airport",
+        "city": "Geneva",
+        "country": "Switzerland",
+        "lat": 46.2381,
+        "lon": 6.10895,
+        "is_hub": false
+    },
+    {
+        "iata": "ZRH",
+        "name": "Zürich Airport",
+        "city": "Zurich",
+        "country": "Switzerland",
+        "lat": 47.4647,
+        "lon": 8.54917,
+        "is_hub": false
+    },
+    {
+        "iata": "ESB",
+        "name": "Esenboğa International Airport",
+        "city": "Ankara",
+        "country": "Turkey",
+        "lat": 40.1281,
+        "lon": 32.9951,
+        "is_hub": false
+    },
+    {
+        "iata": "ADA",
+        "name": "Adana Airport",
+        "city": "Adana",
+        "country": "Turkey",
+        "lat": 36.9822,
+        "lon": 35.2804,
+        "is_hub": false
+    },
+    {
+        "iata": "KIV",
+        "name": "Chişinău International Airport",
+        "city": "Chisinau",
+        "country": "Moldova",
+        "lat": 46.9277,
+        "lon": 28.931,
+        "is_hub": false
+    },
+    {
+        "iata": "SKP",
+        "name": "Skopje Alexander the Great Airport",
+        "city": "Skopje",
+        "country": "Macedonia",
+        "lat": 41.9616,
+        "lon": 21.6214,
+        "is_hub": false
+    },
+    {
+        "iata": "BEG",
+        "name": "Belgrade Nikola Tesla Airport",
+        "city": "Belgrade",
+        "country": "Serbia",
+        "lat": 44.8184,
+        "lon": 20.3091,
+        "is_hub": false
+    },
+    {
+        "iata": "KBL",
+        "name": "Hamid Karzai International Airport",
+        "city": "Kabul",
+        "country": "Afghanistan",
+        "lat": 34.5659,
+        "lon": 69.2123,
+        "is_hub": false
+    },
+    {
+        "iata": "KDH",
+        "name": "Kandahar Airport",
+        "city": "Kandahar",
+        "country": "Afghanistan",
+        "lat": 31.5058,
+        "lon": 65.8478,
+        "is_hub": false
+    },
+    {
+        "iata": "BAH",
+        "name": "Bahrain International Airport",
+        "city": "Bahrain",
+        "country": "Bahrain",
+        "lat": 26.2708,
+        "lon": 50.6336,
+        "is_hub": true
+    },
+    {
+        "iata": "AHB",
+        "name": "Abha Regional Airport",
+        "city": "Abha",
+        "country": "Saudi Arabia",
+        "lat": 18.2404,
+        "lon": 42.6566,
+        "is_hub": false
+    },
+    {
+        "iata": "HOF",
+        "name": "Al Ahsa Airport",
+        "city": "Al-ahsa",
+        "country": "Saudi Arabia",
+        "lat": 25.2853,
+        "lon": 49.4852,
+        "is_hub": false
+    },
+    {
+        "iata": "ABT",
+        "name": "Al Baha Airport",
+        "city": "El-baha",
+        "country": "Saudi Arabia",
+        "lat": 20.2961,
+        "lon": 41.6343,
+        "is_hub": false
+    },
+    {
+        "iata": "BHH",
+        "name": "Bisha Airport",
+        "city": "Bisha",
+        "country": "Saudi Arabia",
+        "lat": 19.9844,
+        "lon": 42.6209,
+        "is_hub": false
+    },
+    {
+        "iata": "DMM",
+        "name": "King Fahd International Airport",
+        "city": "Dammam",
+        "country": "Saudi Arabia",
+        "lat": 26.4712,
+        "lon": 49.7979,
+        "is_hub": true
+    },
+    {
+        "iata": "GIZ",
+        "name": "Jizan Regional Airport",
+        "city": "Gizan",
+        "country": "Saudi Arabia",
+        "lat": 16.9011,
+        "lon": 42.5858,
+        "is_hub": false
+    },
+    {
+        "iata": "ELQ",
+        "name": "Gassim Airport",
+        "city": "Gassim",
+        "country": "Saudi Arabia",
+        "lat": 26.3028,
+        "lon": 43.7744,
+        "is_hub": false
+    },
+    {
+        "iata": "URY",
+        "name": "Gurayat Domestic Airport",
+        "city": "Guriat",
+        "country": "Saudi Arabia",
+        "lat": 31.41241,
+        "lon": 37.2789,
+        "is_hub": false
+    },
+    {
+        "iata": "HAS",
+        "name": "Ha'il Airport",
+        "city": "Hail",
+        "country": "Saudi Arabia",
+        "lat": 27.4379,
+        "lon": 41.6863,
+        "is_hub": false
+    },
+    {
+        "iata": "JED",
+        "name": "King Abdulaziz International Airport",
+        "city": "Jeddah",
+        "country": "Saudi Arabia",
+        "lat": 21.6796,
+        "lon": 39.1565,
+        "is_hub": true
+    },
+    {
+        "iata": "MED",
+        "name": "Prince Mohammad Bin Abdulaziz Airport",
+        "city": "Madinah",
+        "country": "Saudi Arabia",
+        "lat": 24.5534,
+        "lon": 39.7051,
+        "is_hub": false
+    },
+    {
+        "iata": "EAM",
+        "name": "Nejran Airport",
+        "city": "Nejran",
+        "country": "Saudi Arabia",
+        "lat": 17.6114,
+        "lon": 44.4192,
+        "is_hub": false
+    },
+    {
+        "iata": "AQI",
+        "name": "Al Qaisumah/Hafr Al Batin Airport",
+        "city": "Hafr Al-batin",
+        "country": "Saudi Arabia",
+        "lat": 28.3352,
+        "lon": 46.1251,
+        "is_hub": false
+    },
+    {
+        "iata": "RAH",
+        "name": "Rafha Domestic Airport",
+        "city": "Rafha",
+        "country": "Saudi Arabia",
+        "lat": 29.6264,
+        "lon": 43.4906,
+        "is_hub": false
+    },
+    {
+        "iata": "RUH",
+        "name": "King Khaled International Airport",
+        "city": "Riyadh",
+        "country": "Saudi Arabia",
+        "lat": 24.9576,
+        "lon": 46.6988,
+        "is_hub": true
+    },
+    {
+        "iata": "RAE",
+        "name": "Arar Domestic Airport",
+        "city": "Arar",
+        "country": "Saudi Arabia",
+        "lat": 30.9066,
+        "lon": 41.1382,
+        "is_hub": false
+    },
+    {
+        "iata": "SHW",
+        "name": "Sharurah Airport",
+        "city": "Sharurah",
+        "country": "Saudi Arabia",
+        "lat": 17.4669,
+        "lon": 47.1214,
+        "is_hub": false
+    },
+    {
+        "iata": "TUU",
+        "name": "Tabuk Airport",
+        "city": "Tabuk",
+        "country": "Saudi Arabia",
+        "lat": 28.3654,
+        "lon": 36.6189,
+        "is_hub": false
+    },
+    {
+        "iata": "TIF",
+        "name": "Ta’if Regional Airport",
+        "city": "Taif",
+        "country": "Saudi Arabia",
+        "lat": 21.483,
+        "lon": 40.54344,
+        "is_hub": false
+    },
+    {
+        "iata": "TUI",
+        "name": "Turaif Domestic Airport",
+        "city": "Turaif",
+        "country": "Saudi Arabia",
+        "lat": 31.69219,
+        "lon": 38.73154,
+        "is_hub": false
+    },
+    {
+        "iata": "EJH",
+        "name": "Al Wajh Domestic Airport",
+        "city": "Wejh",
+        "country": "Saudi Arabia",
+        "lat": 26.1986,
+        "lon": 36.4764,
+        "is_hub": false
+    },
+    {
+        "iata": "YNB",
+        "name": "Prince Abdulmohsin Bin Abdulaziz Airport",
+        "city": "Yenbo",
+        "country": "Saudi Arabia",
+        "lat": 24.1442,
+        "lon": 38.0634,
+        "is_hub": false
+    },
+    {
+        "iata": "AWZ",
+        "name": "Ahwaz Airport",
+        "city": "Ahwaz",
+        "country": "Iran",
+        "lat": 31.3374,
+        "lon": 48.762,
+        "is_hub": false
+    },
+    {
+        "iata": "BUZ",
+        "name": "Bushehr Airport",
+        "city": "Bushehr",
+        "country": "Iran",
+        "lat": 28.9448,
+        "lon": 50.8346,
+        "is_hub": false
+    },
+    {
+        "iata": "KIH",
+        "name": "Kish International Airport",
+        "city": "Kish Island",
+        "country": "Iran",
+        "lat": 26.5262,
+        "lon": 53.9802,
+        "is_hub": false
+    },
+    {
+        "iata": "BDH",
+        "name": "Bandar Lengeh Airport",
+        "city": "Bandar Lengeh",
+        "country": "Iran",
+        "lat": 26.532,
+        "lon": 54.8248,
+        "is_hub": false
+    },
+    {
+        "iata": "IFN",
+        "name": "Esfahan Shahid Beheshti International Airport",
+        "city": "Esfahan",
+        "country": "Iran",
+        "lat": 32.7508,
+        "lon": 51.8613,
+        "is_hub": false
+    },
+    {
+        "iata": "RAS",
+        "name": "Sardar-e-Jangal Airport",
+        "city": "Rasht",
+        "country": "Iran",
+        "lat": 37.32333,
+        "lon": 49.61778,
+        "is_hub": false
+    },
+    {
+        "iata": "THR",
+        "name": "Mehrabad International Airport",
+        "city": "Teheran",
+        "country": "Iran",
+        "lat": 35.6892,
+        "lon": 51.3134,
+        "is_hub": false
+    },
+    {
+        "iata": "BND",
+        "name": "Bandar Abbas International Airport",
+        "city": "Bandar Abbas",
+        "country": "Iran",
+        "lat": 27.2183,
+        "lon": 56.3778,
+        "is_hub": false
+    },
+    {
+        "iata": "SYZ",
+        "name": "Shiraz Shahid Dastghaib International Airport",
+        "city": "Shiraz",
+        "country": "Iran",
+        "lat": 29.5392,
+        "lon": 52.5898,
+        "is_hub": false
+    },
+    {
+        "iata": "TBZ",
+        "name": "Tabriz International Airport",
+        "city": "Tabriz",
+        "country": "Iran",
+        "lat": 38.1339,
+        "lon": 46.235,
+        "is_hub": false
+    },
+    {
+        "iata": "AZD",
+        "name": "Shahid Sadooghi Airport",
+        "city": "Yazd",
+        "country": "Iran",
+        "lat": 31.9049,
+        "lon": 54.2765,
+        "is_hub": false
+    },
+    {
+        "iata": "ZBR",
+        "name": "Konarak Airport",
+        "city": "Chah Bahar",
+        "country": "Iran",
+        "lat": 25.4433,
+        "lon": 60.3821,
+        "is_hub": false
+    },
+    {
+        "iata": "ZAH",
+        "name": "Zahedan International Airport",
+        "city": "Zahedan",
+        "country": "Iran",
+        "lat": 29.4757,
+        "lon": 60.9062,
+        "is_hub": false
+    },
+    {
+        "iata": "AMM",
+        "name": "Queen Alia International Airport",
+        "city": "Amman",
+        "country": "Jordan",
+        "lat": 31.7226,
+        "lon": 35.9932,
+        "is_hub": false
+    },
+    {
+        "iata": "KWI",
+        "name": "Kuwait International Airport",
+        "city": "Kuwait",
+        "country": "Kuwait",
+        "lat": 29.2266,
+        "lon": 47.9689,
+        "is_hub": true
+    },
+    {
+        "iata": "BEY",
+        "name": "Beirut Rafic Hariri International Airport",
+        "city": "Beirut",
+        "country": "Lebanon",
+        "lat": 33.8209,
+        "lon": 35.4884,
+        "is_hub": false
+    },
+    {
+        "iata": "AUH",
+        "name": "Abu Dhabi International Airport",
+        "city": "Abu Dhabi",
+        "country": "United Arab Emirates",
+        "lat": 24.433,
+        "lon": 54.6511,
+        "is_hub": true
+    },
+    {
+        "iata": "AZI",
+        "name": "Bateen Airport",
+        "city": "Abu Dhabi",
+        "country": "United Arab Emirates",
+        "lat": 24.4283,
+        "lon": 54.4581,
+        "is_hub": false
+    },
+    {
+        "iata": "DXB",
+        "name": "Dubai International Airport",
+        "city": "Dubai",
+        "country": "United Arab Emirates",
+        "lat": 25.2528,
+        "lon": 55.3644,
+        "is_hub": true
+    },
+    {
+        "iata": "SHJ",
+        "name": "Sharjah International Airport",
+        "city": "Sharjah",
+        "country": "United Arab Emirates",
+        "lat": 25.3286,
+        "lon": 55.5172,
+        "is_hub": true
+    },
+    {
+        "iata": "KHS",
+        "name": "Khasab Air Base",
+        "city": "Khasab",
+        "country": "Oman",
+        "lat": 26.171,
+        "lon": 56.2406,
+        "is_hub": false
+    },
+    {
+        "iata": "MCT",
+        "name": "Muscat International Airport",
+        "city": "Muscat",
+        "country": "Oman",
+        "lat": 23.5933,
+        "lon": 58.2844,
+        "is_hub": true
+    },
+    {
+        "iata": "SLL",
+        "name": "Salalah Airport",
+        "city": "Salalah",
+        "country": "Oman",
+        "lat": 17.0387,
+        "lon": 54.0913,
+        "is_hub": false
+    },
+    {
+        "iata": "GWD",
+        "name": "Gwadar International Airport",
+        "city": "Gwadar",
+        "country": "Pakistan",
+        "lat": 25.2333,
+        "lon": 62.3295,
+        "is_hub": false
+    },
+    {
+        "iata": "KHI",
+        "name": "Jinnah International Airport",
+        "city": "Karachi",
+        "country": "Pakistan",
+        "lat": 24.9065,
+        "lon": 67.1608,
+        "is_hub": false
+    },
+    {
+        "iata": "LHE",
+        "name": "Alama Iqbal International Airport",
+        "city": "Lahore",
+        "country": "Pakistan",
+        "lat": 31.5216,
+        "lon": 74.4036,
+        "is_hub": false
+    },
+    {
+        "iata": "MUX",
+        "name": "Multan International Airport",
+        "city": "Multan",
+        "country": "Pakistan",
+        "lat": 30.2032,
+        "lon": 71.4191,
+        "is_hub": false
+    },
+    {
+        "iata": "PEW",
+        "name": "Peshawar International Airport",
+        "city": "Peshawar",
+        "country": "Pakistan",
+        "lat": 33.9939,
+        "lon": 71.5146,
+        "is_hub": false
+    },
+    {
+        "iata": "UET",
+        "name": "Quetta International Airport",
+        "city": "Quetta",
+        "country": "Pakistan",
+        "lat": 30.2514,
+        "lon": 66.9378,
+        "is_hub": false
+    },
+    {
+        "iata": "RYK",
+        "name": "Shaikh Zaid Airport",
+        "city": "Rahim Yar Khan",
+        "country": "Pakistan",
+        "lat": 28.3839,
+        "lon": 70.2796,
+        "is_hub": false
+    },
+    {
+        "iata": "BSR",
+        "name": "Basrah International Airport",
+        "city": "Basrah",
+        "country": "Iraq",
+        "lat": 30.5491,
+        "lon": 47.6621,
+        "is_hub": false
+    },
+    {
+        "iata": "TPE",
+        "name": "Taiwan Taoyuan International Airport",
+        "city": "Taipei",
+        "country": "Taiwan",
+        "lat": 25.0777,
+        "lon": 121.233,
+        "is_hub": false
+    },
+    {
+        "iata": "NRT",
+        "name": "Narita International Airport",
+        "city": "Tokyo",
+        "country": "Japan",
+        "lat": 35.7647,
+        "lon": 140.386,
+        "is_hub": false
+    },
+    {
+        "iata": "HND",
+        "name": "Tokyo Haneda International Airport",
+        "city": "Tokyo",
+        "country": "Japan",
+        "lat": 35.5523,
+        "lon": 139.78,
+        "is_hub": false
+    },
+    {
+        "iata": "MNL",
+        "name": "Ninoy Aquino International Airport",
+        "city": "Manila",
+        "country": "Philippines",
+        "lat": 14.5086,
+        "lon": 121.02,
+        "is_hub": false
+    },
+    {
+        "iata": "GIG",
+        "name": "Rio Galeão – Tom Jobim International Airport",
+        "city": "Rio De Janeiro",
+        "country": "Brazil",
+        "lat": -22.81,
+        "lon": -43.25056,
+        "is_hub": false
+    },
+    {
+        "iata": "GRU",
+        "name": "Guarulhos - Governador André Franco Montoro International Airport",
+        "city": "Sao Paulo",
+        "country": "Brazil",
+        "lat": -23.43556,
+        "lon": -46.47306,
+        "is_hub": false
+    },
+    {
+        "iata": "ALA",
+        "name": "Almaty Airport",
+        "city": "Alma-ata",
+        "country": "Kazakhstan",
+        "lat": 43.3521,
+        "lon": 77.0405,
+        "is_hub": false
+    },
+    {
+        "iata": "TSE",
+        "name": "Astana International Airport",
+        "city": "Tselinograd",
+        "country": "Kazakhstan",
+        "lat": 51.0222,
+        "lon": 71.4669,
+        "is_hub": false
+    },
+    {
+        "iata": "FRU",
+        "name": "Manas International Airport",
+        "city": "Bishkek",
+        "country": "Kyrgyzstan",
+        "lat": 43.0613,
+        "lon": 74.4776,
+        "is_hub": false
+    },
+    {
+        "iata": "CIT",
+        "name": "Shymkent Airport",
+        "city": "Chimkent",
+        "country": "Kazakhstan",
+        "lat": 42.3642,
+        "lon": 69.4789,
+        "is_hub": false
+    },
+    {
+        "iata": "GYD",
+        "name": "Heydar Aliyev International Airport",
+        "city": "Baku",
+        "country": "Azerbaijan",
+        "lat": 40.4675,
+        "lon": 50.0467,
+        "is_hub": false
+    },
+    {
+        "iata": "KBP",
+        "name": "Boryspil International Airport",
+        "city": "Kiev",
+        "country": "Ukraine",
+        "lat": 50.345,
+        "lon": 30.8947,
+        "is_hub": false
+    },
+    {
+        "iata": "DOK",
+        "name": "Donetsk International Airport",
+        "city": "Donetsk",
+        "country": "Ukraine",
+        "lat": 48.0736,
+        "lon": 37.7397,
+        "is_hub": false
+    },
+    {
+        "iata": "IEV",
+        "name": "Kiev Zhuliany International Airport",
+        "city": "Kiev",
+        "country": "Ukraine",
+        "lat": 50.40194,
+        "lon": 30.45194,
+        "is_hub": false
+    },
+    {
+        "iata": "ODS",
+        "name": "Odessa International Airport",
+        "city": "Odessa",
+        "country": "Ukraine",
+        "lat": 46.4268,
+        "lon": 30.6765,
+        "is_hub": false
+    },
+    {
+        "iata": "LED",
+        "name": "Pulkovo Airport",
+        "city": "St. Petersburg",
+        "country": "Russia",
+        "lat": 59.8003,
+        "lon": 30.2625,
+        "is_hub": false
+    },
+    {
+        "iata": "MSQ",
+        "name": "Minsk National Airport",
+        "city": "Minsk 2",
+        "country": "Belarus",
+        "lat": 53.8825,
+        "lon": 28.0307,
+        "is_hub": false
+    },
+    {
+        "iata": "OMS",
+        "name": "Omsk Central Airport",
+        "city": "Omsk",
+        "country": "Russia",
+        "lat": 54.967,
+        "lon": 73.3105,
+        "is_hub": false
+    },
+    {
+        "iata": "KRR",
+        "name": "Krasnodar Pashkovsky International Airport",
+        "city": "Krasnodar",
+        "country": "Russia",
+        "lat": 45.0347,
+        "lon": 39.1705,
+        "is_hub": false
+    },
+    {
+        "iata": "MRV",
+        "name": "Mineralnyye Vody Airport",
+        "city": "Mineralnye Vody",
+        "country": "Russia",
+        "lat": 44.2251,
+        "lon": 43.0819,
+        "is_hub": false
+    },
+    {
+        "iata": "ROV",
+        "name": "Platov International Airport",
+        "city": "Rostov",
+        "country": "Russia",
+        "lat": 47.49389,
+        "lon": 39.92472,
+        "is_hub": false
+    },
+    {
+        "iata": "VOG",
+        "name": "Volgograd International Airport",
+        "city": "Volgograd",
+        "country": "Russia",
+        "lat": 48.7825,
+        "lon": 44.3455,
+        "is_hub": false
+    },
+    {
+        "iata": "CEK",
+        "name": "Chelyabinsk Balandino Airport",
+        "city": "Chelyabinsk",
+        "country": "Russia",
+        "lat": 55.3058,
+        "lon": 61.5033,
+        "is_hub": false
+    },
+    {
+        "iata": "PEE",
+        "name": "Bolshoye Savino Airport",
+        "city": "Perm",
+        "country": "Russia",
+        "lat": 57.9145,
+        "lon": 56.0212,
+        "is_hub": false
+    },
+    {
+        "iata": "SVX",
+        "name": "Koltsovo Airport",
+        "city": "Yekaterinburg",
+        "country": "Russia",
+        "lat": 56.7431,
+        "lon": 60.8027,
+        "is_hub": false
+    },
+    {
+        "iata": "ASB",
+        "name": "Ashgabat International Airport",
+        "city": "Ashkhabad",
+        "country": "Turkmenistan",
+        "lat": 37.9868,
+        "lon": 58.361,
+        "is_hub": false
+    },
+    {
+        "iata": "DYU",
+        "name": "Dushanbe Airport",
+        "city": "Dushanbe",
+        "country": "Tajikistan",
+        "lat": 38.5433,
+        "lon": 68.825,
+        "is_hub": false
+    },
+    {
+        "iata": "TAS",
+        "name": "Tashkent International Airport",
+        "city": "Tashkent",
+        "country": "Uzbekistan",
+        "lat": 41.2579,
+        "lon": 69.2812,
+        "is_hub": false
+    },
+    {
+        "iata": "SVO",
+        "name": "Sheremetyevo International Airport",
+        "city": "Moscow",
+        "country": "Russia",
+        "lat": 55.9726,
+        "lon": 37.4146,
+        "is_hub": false
+    },
+    {
+        "iata": "VKO",
+        "name": "Vnukovo International Airport",
+        "city": "Moscow",
+        "country": "Russia",
+        "lat": 55.5915,
+        "lon": 37.2615,
+        "is_hub": false
+    },
+    {
+        "iata": "KZN",
+        "name": "Kazan International Airport",
+        "city": "Kazan",
+        "country": "Russia",
+        "lat": 55.6062,
+        "lon": 49.2787,
+        "is_hub": false
+    },
+    {
+        "iata": "UFA",
+        "name": "Ufa International Airport",
+        "city": "Ufa",
+        "country": "Russia",
+        "lat": 54.5575,
+        "lon": 55.8744,
+        "is_hub": false
+    },
+    {
+        "iata": "KUF",
+        "name": "Kurumoch International Airport",
+        "city": "Samara",
+        "country": "Russia",
+        "lat": 53.5049,
+        "lon": 50.1643,
+        "is_hub": false
+    },
+    {
+        "iata": "AMD",
+        "name": "Sardar Vallabhbhai Patel International Airport",
+        "city": "Ahmedabad",
+        "country": "India",
+        "lat": 23.0772,
+        "lon": 72.6347,
+        "is_hub": false
+    },
+    {
+        "iata": "BOM",
+        "name": "Chhatrapati Shivaji International Airport",
+        "city": "Mumbai",
+        "country": "India",
+        "lat": 19.0887,
+        "lon": 72.8679,
+        "is_hub": false
+    },
+    {
+        "iata": "GOI",
+        "name": "Dabolim Airport",
+        "city": "Goa",
+        "country": "India",
+        "lat": 15.3808,
+        "lon": 73.8314,
+        "is_hub": false
+    },
+    {
+        "iata": "NAG",
+        "name": "Dr. Babasaheb Ambedkar International Airport",
+        "city": "Nagpur",
+        "country": "India",
+        "lat": 21.0922,
+        "lon": 79.0472,
+        "is_hub": false
+    },
+    {
+        "iata": "PNQ",
+        "name": "Pune Airport",
+        "city": "Pune",
+        "country": "India",
+        "lat": 18.5821,
+        "lon": 73.9197,
+        "is_hub": false
+    },
+    {
+        "iata": "CMB",
+        "name": "Bandaranaike International Colombo Airport",
+        "city": "Colombo",
+        "country": "Sri Lanka",
+        "lat": 7.18076,
+        "lon": 79.8841,
+        "is_hub": false
+    },
+    {
+        "iata": "CCU",
+        "name": "Netaji Subhash Chandra Bose International Airport",
+        "city": "Kolkata",
+        "country": "India",
+        "lat": 22.6547,
+        "lon": 88.4467,
+        "is_hub": false
+    },
+    {
+        "iata": "CGP",
+        "name": "Shah Amanat International Airport",
+        "city": "Chittagong",
+        "country": "Bangladesh",
+        "lat": 22.2496,
+        "lon": 91.8133,
+        "is_hub": false
+    },
+    {
+        "iata": "ZYL",
+        "name": "Osmany International Airport",
+        "city": "Sylhet Osmani",
+        "country": "Bangladesh",
+        "lat": 24.9632,
+        "lon": 91.8668,
+        "is_hub": false
+    },
+    {
+        "iata": "DAC",
+        "name": "Hazrat Shahjalal International Airport",
+        "city": "Dhaka",
+        "country": "Bangladesh",
+        "lat": 23.84335,
+        "lon": 90.39778,
+        "is_hub": false
+    },
+    {
+        "iata": "HKG",
+        "name": "Hong Kong International Airport",
+        "city": "Hong Kong",
+        "country": "Hong Kong",
+        "lat": 22.3089,
+        "lon": 113.915,
+        "is_hub": false
+    },
+    {
+        "iata": "ATQ",
+        "name": "Sri Guru Ram Dass Jee International Airport",
+        "city": "Amritsar",
+        "country": "India",
+        "lat": 31.7096,
+        "lon": 74.7973,
+        "is_hub": false
+    },
+    {
+        "iata": "DEL",
+        "name": "Indira Gandhi International Airport",
+        "city": "Delhi",
+        "country": "India",
+        "lat": 28.5665,
+        "lon": 77.1031,
+        "is_hub": false
+    },
+    {
+        "iata": "JAI",
+        "name": "Jaipur International Airport",
+        "city": "Jaipur",
+        "country": "India",
+        "lat": 26.8242,
+        "lon": 75.8122,
+        "is_hub": false
+    },
+    {
+        "iata": "LKO",
+        "name": "Chaudhary Charan Singh International Airport",
+        "city": "Lucknow",
+        "country": "India",
+        "lat": 26.7606,
+        "lon": 80.8893,
+        "is_hub": false
+    },
+    {
+        "iata": "KTM",
+        "name": "Tribhuvan International Airport",
+        "city": "Kathmandu",
+        "country": "Nepal",
+        "lat": 27.6966,
+        "lon": 85.3591,
+        "is_hub": false
+    },
+    {
+        "iata": "BLR",
+        "name": "Kempegowda International Airport",
+        "city": "Bangalore",
+        "country": "India",
+        "lat": 13.1979,
+        "lon": 77.7063,
+        "is_hub": false
+    },
+    {
+        "iata": "CJB",
+        "name": "Coimbatore International Airport",
+        "city": "Coimbatore",
+        "country": "India",
+        "lat": 11.03,
+        "lon": 77.0434,
+        "is_hub": false
+    },
+    {
+        "iata": "COK",
+        "name": "Cochin International Airport",
+        "city": "Kochi",
+        "country": "India",
+        "lat": 10.152,
+        "lon": 76.4019,
+        "is_hub": false
+    },
+    {
+        "iata": "CCJ",
+        "name": "Calicut International Airport",
+        "city": "Calicut",
+        "country": "India",
+        "lat": 11.1368,
+        "lon": 75.9553,
+        "is_hub": false
+    },
+    {
+        "iata": "IXE",
+        "name": "Mangalore International Airport",
+        "city": "Mangalore",
+        "country": "India",
+        "lat": 12.9613,
+        "lon": 74.8901,
+        "is_hub": false
+    },
+    {
+        "iata": "MAA",
+        "name": "Chennai International Airport",
+        "city": "Madras",
+        "country": "India",
+        "lat": 12.99001,
+        "lon": 80.1693,
+        "is_hub": false
+    },
+    {
+        "iata": "TRV",
+        "name": "Trivandrum International Airport",
+        "city": "Trivandrum",
+        "country": "India",
+        "lat": 8.48212,
+        "lon": 76.9201,
+        "is_hub": false
+    },
+    {
+        "iata": "MLE",
+        "name": "Malé International Airport",
+        "city": "Male",
+        "country": "Maldives",
+        "lat": 4.19183,
+        "lon": 73.5291,
+        "is_hub": false
+    },
+    {
+        "iata": "HKT",
+        "name": "Phuket International Airport",
+        "city": "Phuket",
+        "country": "Thailand",
+        "lat": 8.1132,
+        "lon": 98.3169,
+        "is_hub": false
+    },
+    {
+        "iata": "SGN",
+        "name": "Tan Son Nhat International Airport",
+        "city": "Ho Chi Minh City",
+        "country": "Vietnam",
+        "lat": 10.8188,
+        "lon": 106.652,
+        "is_hub": false
+    },
+    {
+        "iata": "RGN",
+        "name": "Yangon International Airport",
+        "city": "Yangon",
+        "country": "Burma",
+        "lat": 16.9073,
+        "lon": 96.1332,
+        "is_hub": false
+    },
+    {
+        "iata": "BWN",
+        "name": "Brunei International Airport",
+        "city": "Bandar Seri Begawan",
+        "country": "Brunei",
+        "lat": 4.9442,
+        "lon": 114.928,
+        "is_hub": false
+    },
+    {
+        "iata": "CGK",
+        "name": "Soekarno-Hatta International Airport",
+        "city": "Jakarta",
+        "country": "Indonesia",
+        "lat": -6.12557,
+        "lon": 106.656,
+        "is_hub": false
+    },
+    {
+        "iata": "KUL",
+        "name": "Kuala Lumpur International Airport",
+        "city": "Kuala Lumpur",
+        "country": "Malaysia",
+        "lat": 2.74558,
+        "lon": 101.71,
+        "is_hub": false
+    },
+    {
+        "iata": "SIN",
+        "name": "Singapore Changi Airport",
+        "city": "Singapore",
+        "country": "Singapore",
+        "lat": 1.35019,
+        "lon": 103.994,
+        "is_hub": false
+    },
+    {
+        "iata": "BNE",
+        "name": "Brisbane International Airport",
+        "city": "Brisbane",
+        "country": "Australia",
+        "lat": -27.3842,
+        "lon": 153.117,
+        "is_hub": false
+    },
+    {
+        "iata": "MEL",
+        "name": "Melbourne International Airport",
+        "city": "Melbourne",
+        "country": "Australia",
+        "lat": -37.6733,
+        "lon": 144.843,
+        "is_hub": false
+    },
+    {
+        "iata": "ADL",
+        "name": "Adelaide International Airport",
+        "city": "Adelaide",
+        "country": "Australia",
+        "lat": -34.945,
+        "lon": 138.53101,
+        "is_hub": false
+    },
+    {
+        "iata": "PER",
+        "name": "Perth International Airport",
+        "city": "Perth",
+        "country": "Australia",
+        "lat": -31.9403,
+        "lon": 115.967,
+        "is_hub": false
+    },
+    {
+        "iata": "SYD",
+        "name": "Sydney Kingsford Smith International Airport",
+        "city": "Sydney",
+        "country": "Australia",
+        "lat": -33.9461,
+        "lon": 151.177,
+        "is_hub": false
+    },
+    {
+        "iata": "PEK",
+        "name": "Beijing Capital International Airport",
+        "city": "Beijing",
+        "country": "China",
+        "lat": 40.0801,
+        "lon": 116.585,
+        "is_hub": false
+    },
+    {
+        "iata": "CAN",
+        "name": "Guangzhou Baiyun International Airport",
+        "city": "Guangzhou",
+        "country": "China",
+        "lat": 23.3924,
+        "lon": 113.299,
+        "is_hub": false
+    },
+    {
+        "iata": "KMG",
+        "name": "Kunming Changshui International Airport",
+        "city": "Kunming",
+        "country": "China",
+        "lat": 25.10194,
+        "lon": 102.92917,
+        "is_hub": false
+    },
+    {
+        "iata": "HGH",
+        "name": "Hangzhou Xiaoshan International Airport",
+        "city": "Hangzhou",
+        "country": "China",
+        "lat": 30.2295,
+        "lon": 120.434,
+        "is_hub": false
+    },
+    {
+        "iata": "CKG",
+        "name": "Chongqing Jiangbei International Airport",
+        "city": "Chongqing",
+        "country": "China",
+        "lat": 29.7192,
+        "lon": 106.642,
+        "is_hub": false
+    },
+    {
+        "iata": "CTU",
+        "name": "Chengdu Shuangliu International Airport",
+        "city": "Chengdu",
+        "country": "China",
+        "lat": 30.5785,
+        "lon": 103.947,
+        "is_hub": false
+    },
+    {
+        "iata": "PVG",
+        "name": "Shanghai Pudong International Airport",
+        "city": "Shanghai",
+        "country": "China",
+        "lat": 31.1434,
+        "lon": 121.805,
+        "is_hub": false
+    },
+    {
+        "iata": "HBE",
+        "name": "Borg El Arab International Airport",
+        "city": "Alexandria",
+        "country": "Egypt",
+        "lat": 30.9177,
+        "lon": 29.6964,
+        "is_hub": false
+    },
+    {
+        "iata": "BOS",
+        "name": "General Edward Lawrence Logan International Airport",
+        "city": "Boston",
+        "country": "United States",
+        "lat": 42.3643,
+        "lon": -71.0052,
+        "is_hub": false
+    },
+    {
+        "iata": "SFO",
+        "name": "San Francisco International Airport",
+        "city": "San Francisco",
+        "country": "United States",
+        "lat": 37.619,
+        "lon": -122.375,
+        "is_hub": false
+    },
+    {
+        "iata": "LAX",
+        "name": "Los Angeles International Airport",
+        "city": "Los Angeles",
+        "country": "United States",
+        "lat": 33.9425,
+        "lon": -118.408,
+        "is_hub": false
+    },
+    {
+        "iata": "IAH",
+        "name": "George Bush Intercontinental Houston Airport",
+        "city": "Houston",
+        "country": "United States",
+        "lat": 29.9844,
+        "lon": -95.3414,
+        "is_hub": false
+    },
+    {
+        "iata": "SEA",
+        "name": "Seattle Tacoma International Airport",
+        "city": "Seattle",
+        "country": "United States",
+        "lat": 47.449,
+        "lon": -122.309,
+        "is_hub": false
+    },
+    {
+        "iata": "DFW",
+        "name": "Dallas Fort Worth International Airport",
+        "city": "Dallas-Fort Worth",
+        "country": "United States",
+        "lat": 32.8968,
+        "lon": -97.038,
+        "is_hub": false
+    },
+    {
+        "iata": "ATL",
+        "name": "Hartsfield Jackson Atlanta International Airport",
+        "city": "Atlanta",
+        "country": "United States",
+        "lat": 33.6367,
+        "lon": -84.4281,
+        "is_hub": false
+    },
+    {
+        "iata": "IAD",
+        "name": "Washington Dulles International Airport",
+        "city": "Washington",
+        "country": "United States",
+        "lat": 38.9445,
+        "lon": -77.4558,
+        "is_hub": false
+    },
+    {
+        "iata": "PHL",
+        "name": "Philadelphia International Airport",
+        "city": "Philadelphia",
+        "country": "United States",
+        "lat": 39.8719,
+        "lon": -75.2411,
+        "is_hub": false
+    },
+    {
+        "iata": "JFK",
+        "name": "John F Kennedy International Airport",
+        "city": "New York",
+        "country": "United States",
+        "lat": 40.6398,
+        "lon": -73.7789,
+        "is_hub": false
+    },
+    {
+        "iata": "ORD",
+        "name": "Chicago O'Hare International Airport",
+        "city": "Chicago",
+        "country": "United States",
+        "lat": 41.9786,
+        "lon": -87.9048,
+        "is_hub": false
+    },
+    {
+        "iata": "BKK",
+        "name": "Suvarnabhumi Airport",
+        "city": "Bangkok",
+        "country": "Thailand",
+        "lat": 13.6811,
+        "lon": 100.747,
+        "is_hub": false
+    },
+    {
+        "iata": "SUB",
+        "name": "Juanda International Airport",
+        "city": "Surabaya",
+        "country": "Indonesia",
+        "lat": -7.37983,
+        "lon": 112.787,
+        "is_hub": false
+    },
+    {
+        "iata": "ICN",
+        "name": "Incheon International Airport",
+        "city": "Seoul",
+        "country": "South Korea",
+        "lat": 37.4691,
+        "lon": 126.451,
+        "is_hub": false
+    },
+    {
+        "iata": "ATH",
+        "name": "Eleftherios Venizelos International Airport",
+        "city": "Athens",
+        "country": "Greece",
+        "lat": 37.9364,
+        "lon": 23.9445,
+        "is_hub": false
+    },
+    {
+        "iata": "EVN",
+        "name": "Zvartnots International Airport",
+        "city": "Yerevan",
+        "country": "Armenia",
+        "lat": 40.1473,
+        "lon": 44.3959,
+        "is_hub": false
+    },
+    {
+        "iata": "ASM",
+        "name": "Asmara International Airport",
+        "city": "Asmara",
+        "country": "Eritrea",
+        "lat": 15.2919,
+        "lon": 38.9107,
+        "is_hub": false
+    },
+    {
+        "iata": "TBS",
+        "name": "Tbilisi International Airport",
+        "city": "Tbilisi",
+        "country": "Georgia",
+        "lat": 41.6692,
+        "lon": 44.9547,
+        "is_hub": false
+    },
+    {
+        "iata": "RIY",
+        "name": "Mukalla International Airport",
+        "city": "Mukalla",
+        "country": "Yemen",
+        "lat": 14.6626,
+        "lon": 49.375,
+        "is_hub": false
+    },
+    {
+        "iata": "TAI",
+        "name": "Ta'izz International Airport",
+        "city": "Taiz",
+        "country": "Yemen",
+        "lat": 13.686,
+        "lon": 44.1391,
+        "is_hub": false
+    },
+    {
+        "iata": "HOD",
+        "name": "Hodeidah International Airport",
+        "city": "Hodeidah",
+        "country": "Yemen",
+        "lat": 14.753,
+        "lon": 42.9763,
+        "is_hub": false
+    },
+    {
+        "iata": "ADE",
+        "name": "Aden International Airport",
+        "city": "Aden",
+        "country": "Yemen",
+        "lat": 12.8295,
+        "lon": 45.0288,
+        "is_hub": false
+    },
+    {
+        "iata": "SAH",
+        "name": "Sana'a International Airport",
+        "city": "Sanaa",
+        "country": "Yemen",
+        "lat": 15.4763,
+        "lon": 44.2197,
+        "is_hub": false
+    },
+    {
+        "iata": "EBL",
+        "name": "Erbil International Airport",
+        "city": "Erbil",
+        "country": "Iraq",
+        "lat": 36.2376,
+        "lon": 43.9632,
+        "is_hub": false
+    },
+    {
+        "iata": "KIX",
+        "name": "Kansai International Airport",
+        "city": "Osaka",
+        "country": "Japan",
+        "lat": 34.4273,
+        "lon": 135.244,
+        "is_hub": false
+    },
+    {
+        "iata": "DME",
+        "name": "Domodedovo International Airport",
+        "city": "Moscow",
+        "country": "Russia",
+        "lat": 55.4088,
+        "lon": 37.9063,
+        "is_hub": false
+    },
+    {
+        "iata": "SSH",
+        "name": "Sharm El Sheikh International Airport",
+        "city": "Sharm El Sheikh",
+        "country": "Egypt",
+        "lat": 27.9773,
+        "lon": 34.395,
+        "is_hub": false
+    },
+    {
+        "iata": "NBO",
+        "name": "Jomo Kenyatta International Airport",
+        "city": "Nairobi",
+        "country": "Kenya",
+        "lat": -1.31924,
+        "lon": 36.9278,
+        "is_hub": false
+    },
+    {
+        "iata": "OVB",
+        "name": "Tolmachevo Airport",
+        "city": "Novosibirsk",
+        "country": "Russia",
+        "lat": 55.0126,
+        "lon": 82.6507,
+        "is_hub": false
+    },
+    {
+        "iata": "TJM",
+        "name": "Roshchino International Airport",
+        "city": "Tyumen",
+        "country": "Russia",
+        "lat": 57.1896,
+        "lon": 65.3243,
+        "is_hub": false
+    },
+    {
+        "iata": "JIB",
+        "name": "Djibouti-Ambouli Airport",
+        "city": "Djibouti",
+        "country": "Djibouti",
+        "lat": 11.5473,
+        "lon": 43.1595,
+        "is_hub": false
+    },
+    {
+        "iata": "BGW",
+        "name": "Baghdad International Airport",
+        "city": "Baghdad",
+        "country": "Iraq",
+        "lat": 33.2625,
+        "lon": 44.2346,
+        "is_hub": false
+    },
+    {
+        "iata": "CRK",
+        "name": "Diosdado Macapagal International Airport",
+        "city": "Angeles City",
+        "country": "Philippines",
+        "lat": 15.186,
+        "lon": 120.56,
+        "is_hub": false
+    },
+    {
+        "iata": "GOJ",
+        "name": "Nizhny Novgorod Strigino International Airport",
+        "city": "Nizhniy Novgorod",
+        "country": "Russia",
+        "lat": 56.2301,
+        "lon": 43.784,
+        "is_hub": false
+    },
+    {
+        "iata": "SAW",
+        "name": "Sabiha Gökçen International Airport",
+        "city": "Istanbul",
+        "country": "Turkey",
+        "lat": 40.8986,
+        "lon": 29.3092,
+        "is_hub": false
+    },
+    {
+        "iata": "IKA",
+        "name": "Imam Khomeini International Airport",
+        "city": "Tehran",
+        "country": "Iran",
+        "lat": 35.4161,
+        "lon": 51.1522,
+        "is_hub": false
+    },
+    {
+        "iata": "MHD",
+        "name": "Mashhad International Airport",
+        "city": "Mashhad",
+        "country": "Iran",
+        "lat": 36.2352,
+        "lon": 59.641,
+        "is_hub": false
+    },
+    {
+        "iata": "KJA",
+        "name": "Yemelyanovo Airport",
+        "city": "Krasnoyarsk",
+        "country": "Russia",
+        "lat": 56.1729,
+        "lon": 92.4933,
+        "is_hub": false
+    },
+    {
+        "iata": "ATZ",
+        "name": "Assiut International Airport",
+        "city": "Asyut",
+        "country": "Egypt",
+        "lat": 27.0465,
+        "lon": 31.012,
+        "is_hub": false
+    },
+    {
+        "iata": "PZU",
+        "name": "Port Sudan New International Airport",
+        "city": "Port Sudan",
+        "country": "Sudan",
+        "lat": 19.4336,
+        "lon": 37.2341,
+        "is_hub": false
+    },
+    {
+        "iata": "AJF",
+        "name": "Al-Jawf Domestic Airport",
+        "city": "Al-Jawf",
+        "country": "Saudi Arabia",
+        "lat": 29.7851,
+        "lon": 40.1,
+        "is_hub": false
+    },
+    {
+        "iata": "LRR",
+        "name": "Lar Airport",
+        "city": "Lar",
+        "country": "Iran",
+        "lat": 27.6747,
+        "lon": 54.3833,
+        "is_hub": false
+    },
+    {
+        "iata": "OMH",
+        "name": "Urmia Airport",
+        "city": "Uromiyeh",
+        "country": "Iran",
+        "lat": 37.6681,
+        "lon": 45.0687,
+        "is_hub": false
+    },
+    {
+        "iata": "DEA",
+        "name": "Dera Ghazi Khan Airport",
+        "city": "Dera Ghazi Khan",
+        "country": "Pakistan",
+        "lat": 29.961,
+        "lon": 70.4859,
+        "is_hub": false
+    },
+    {
+        "iata": "TUK",
+        "name": "Turbat International Airport",
+        "city": "Turbat",
+        "country": "Pakistan",
+        "lat": 25.9864,
+        "lon": 63.0302,
+        "is_hub": false
+    },
+    {
+        "iata": "ISU",
+        "name": "Sulaymaniyah International Airport",
+        "city": "Sulaymaniyah",
+        "country": "Iraq",
+        "lat": 35.56175,
+        "lon": 45.31674,
+        "is_hub": false
+    },
+    {
+        "iata": "GXF",
+        "name": "Sayun International Airport",
+        "city": "Sayun Intl",
+        "country": "Yemen",
+        "lat": 15.9661,
+        "lon": 48.7883,
+        "is_hub": false
+    },
+    {
+        "iata": "HRK",
+        "name": "Kharkiv International Airport",
+        "city": "Kharkov",
+        "country": "Ukraine",
+        "lat": 49.9248,
+        "lon": 36.29,
+        "is_hub": false
+    },
+    {
+        "iata": "GBT",
+        "name": "Gorgan Airport",
+        "city": "Gorgan",
+        "country": "Iran",
+        "lat": 36.9094,
+        "lon": 54.4013,
+        "is_hub": false
+    },
+    {
+        "iata": "SKT",
+        "name": "Sialkot Airport",
+        "city": "Sialkot",
+        "country": "Pakistan",
+        "lat": 32.53556,
+        "lon": 74.36389,
+        "is_hub": false
+    },
+    {
+        "iata": "HTY",
+        "name": "Hatay Airport",
+        "city": "Hatay",
+        "country": "Turkey",
+        "lat": 36.36278,
+        "lon": 36.28222,
+        "is_hub": false
+    },
+    {
+        "iata": "NJF",
+        "name": "Al Najaf International Airport",
+        "city": "Najaf",
+        "country": "Iraq",
+        "lat": 31.98985,
+        "lon": 44.40432,
+        "is_hub": false
+    },
+    {
+        "iata": "DWC",
+        "name": "Al Maktoum International Airport",
+        "city": "Dubai",
+        "country": "United Arab Emirates",
+        "lat": 24.89636,
+        "lon": 55.16139,
+        "is_hub": true
+    },
+    {
+        "iata": "HMB",
+        "name": "Sohag International Airport",
+        "city": "Sohag",
+        "country": "Egypt",
+        "lat": 26.34278,
+        "lon": 31.74278,
+        "is_hub": false
+    },
+    {
+        "iata": "ULH",
+        "name": "Majeed Bin Abdulaziz Airport",
+        "city": "Al-Ula",
+        "country": "Saudi Arabia",
+        "lat": 26.48,
+        "lon": 38.12889,
+        "is_hub": false
+    },
+    {
+        "iata": "HRI",
+        "name": "Mattala Rajapaksa International Airport",
+        "city": "Mattala",
+        "country": "Sri Lanka",
+        "lat": 6.28447,
+        "lon": 81.12413,
+        "is_hub": false
+    },
+    {
+        "iata": "XSB",
+        "name": "Sir Bani Yas Airport",
+        "city": "Sir Bani Yas Island",
+        "country": "United Arab Emirates",
+        "lat": 24.28361,
+        "lon": 52.58028,
+        "is_hub": false
+    },
+    {
+        "iata": "DOH",
+        "name": "Hamad International Airport",
+        "city": "Doha",
+        "country": "Qatar",
+        "lat": 25.27306,
+        "lon": 51.60806,
+        "is_hub": true
+    },
+    {
+        "iata": "DWD",
+        "name": "King Salman Abdulaziz Airport",
+        "city": "",
+        "country": "Saudi Arabia",
+        "lat": 24.4499,
+        "lon": 44.1212,
+        "is_hub": false
+    },
+    {
+        "iata": "IST",
+        "name": "Istanbul Airport",
+        "city": "Istanbul",
+        "country": "Turkey",
+        "lat": 41.27528,
+        "lon": 28.75194,
+        "is_hub": false
+    },
+    {
+        "iata": "ISB",
+        "name": "New Islamabad International Airport",
+        "city": "Islamabad",
+        "country": "Pakistan",
+        "lat": 33.56071,
+        "lon": 72.85161,
+        "is_hub": false
+    }
+]

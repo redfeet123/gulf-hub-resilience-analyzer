@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+analysis/raw/
+dbt_project/target/
+dbt_project/logs/
+*.duckdb*
+.DS_Store

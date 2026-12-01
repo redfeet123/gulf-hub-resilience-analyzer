@@ -1,0 +1,7 @@
+gulf_hub_resilience:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: "gulf_network.duckdb"
+      threads: 4
