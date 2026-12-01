@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gulf hub disruption simulator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <header class="topbar">
+    <h1 class="topbar-title">Gulf hub disruption simulator</h1>
+    <p class="topbar-subtitle">Static OpenFlights route network resilience across 11 Gulf aviation hubs</p>
+  </header>
+
+  <div class="workspace">
+    <aside class="control-panel" aria-label="Simulation controls">
+      <section class="panel">
+        <div class="panel-header">
+          <h2 class="panel-heading">Hubs to close</h2>
+          <button type="button" id="clear-hubs-btn" class="mini-btn" disabled>Reset</button>
+        </div>
+        <div class="preset-row" aria-label="Airspace presets">
+          <button type="button" class="mini-btn" data-preset="UAE">UAE (4)</button>
+          <button type="button" class="mini-btn" data-preset="SAU">Saudi (3)</button>
+        </div>
+        <div id="hub-check-list" class="hub-radio-list" role="group" aria-label="Hubs to close"></div>
+      </section>
+
+      <section class="panel">
+        <h2 class="panel-heading">Route filters</h2>
+        <label class="field-label" for="airline-filter">Airline</label>
+        <select id="airline-filter" class="field-select">
+          <option value="">All airlines</option>
+        </select>
+        <label class="check-inline">
+          <input type="checkbox" id="single-carrier-only">
+          <span>Single-carrier routes only</span>
+        </label>
+      </section>
+
+      <section class="panel note-panel">
+        <h2 class="panel-heading">About this data</h2>
+        <p class="note-text">
+          OpenFlights is a static route snapshot, not live schedules or passenger volumes.
+          Detours are computed across the global route graph.
+        </p>
+      </section>
+    </aside>
+
+    <main class="main-area">
+      <section class="kpi-grid" aria-label="Disruption summary">
+        <div class="panel kpi-card">
+          <div class="kpi-label">Destinations cut off</div>
+          <div id="kpi-unreachable" class="kpi-value">0</div>
+          <div id="kpi-seats" class="kpi-sub">0 est. seats/wave</div>
+        </div>
+        <div class="panel kpi-card">
+          <div class="kpi-label">Destinations with added stops</div>
+          <div id="kpi-extra-stops" class="kpi-value">0</div>
+        </div>
+        <div class="panel kpi-card">
+          <div class="kpi-label">Average added stops</div>
+          <div id="kpi-avg-stops" class="kpi-value">0.00</div>
+          <div id="kpi-avg-km" class="kpi-sub">0 km avg detour</div>
+        </div>
+        <div class="panel kpi-card">
+          <div class="kpi-label">Hub absorbing most traffic</div>
+          <div id="kpi-top-hub" class="kpi-value">—</div>
+          <div id="kpi-load" class="kpi-sub">No reroute load</div>
+        </div>
+      </section>
+
+      <section class="panel map-panel" aria-label="Route network map">
+        <div class="panel-header">
+          <h2 class="panel-heading">Network topology</h2>
+          <span id="map-status" class="panel-meta">Baseline: all 11 hubs operational</span>
+        </div>
+        <div id="map" class="map-container"></div>
+      </section>
+
+      <section class="bottom-grid">
+        <div class="panel chart-panel">
+          <div class="panel-header">
+            <div>
+              <h2 id="chart-heading" class="panel-heading">Hub ranking (betweenness centrality)</h2>
+              <span id="chart-subtitle" class="panel-meta">Normalized shortest-path share</span>
+            </div>
+            <button type="button" id="compare-toggle" class="toggle-btn" aria-pressed="false">
+              Compare hubs
+            </button>
+          </div>
+          <div id="hub-chart" class="chart-container"></div>
+        </div>
+
+        <div class="panel table-panel">
+          <div class="panel-header">
+            <div>
+              <h2 class="panel-heading">Affected destinations</h2>
+              <span id="table-count" class="panel-meta">0 affected</span>
+            </div>
+            <div class="header-actions">
+              <button type="button" id="show-unaffected-toggle" class="toggle-btn" aria-pressed="false">
+                Show 0-stop backups
+              </button>
+              <button type="button" id="export-csv-btn" class="toggle-btn" disabled>
+                Export CSV
+              </button>
+            </div>
+          </div>
+          <div class="table-scroll">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th><button type="button" class="sort-btn" data-sort="iata">IATA</button></th>
+                  <th><button type="button" class="sort-btn" data-sort="name">Airport</button></th>
+                  <th><button type="button" class="sort-btn" data-sort="country">Country</button></th>
+                  <th class="num"><button type="button" class="sort-btn" data-sort="stops_before">Before</button></th>
+                  <th class="num"><button type="button" class="sort-btn" data-sort="stops_after">After</button></th>
+                  <th>Original route</th>
+                  <th>Detour path</th>
+                  <th>Carriers</th>
+                  <th class="num"><button type="button" class="sort-btn" data-sort="extra_km">Extra km</button></th>
+                  <th><button type="button" class="sort-btn" data-sort="status">Status</button></th>
+                </tr>
+              </thead>
+              <tbody id="affected-tbody">
+                <tr>
+                  <td colspan="10" class="empty-cell">Select one or more hubs on the left to inspect affected
+                    destinations.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    Data source: OpenFlights (static airports and routes snapshot) · Built by Ammar
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="app.js"></script>
+</body>
+
+</html>
